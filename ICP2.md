@@ -28,7 +28,7 @@ The above command genarates a file in output directory with the words count.
 
 1.Create a jar file which has class with logic to find the words which starts with "a"
 
-2.## Run the jar file on sample.txt file
+2. ## Run the jar file on sample.txt file
 
 jar /home/cloudera/WordCountA.jar WordCountA /home/cloudera/sample.txt outputA
  
