@@ -23,6 +23,10 @@ jar /home/cloudera/WordCount.jar WordCount /home/cloudera/sample.txt output
 
 The above command genarates a file in output directory with the words count.
 
+Output:
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP2/Documentation/word%20count%20output.png)
+
+
 
                     ## Exercise 2- WordCount starting with letter "a"
 
@@ -33,3 +37,6 @@ The above command genarates a file in output directory with the words count.
 jar /home/cloudera/WordCountA.jar WordCountA /home/cloudera/sample.txt outputA
  
 3.The above command genarates an output directory "outputA" with the results
+
+Output:
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP2/Documentation/WordsWithA.png)
