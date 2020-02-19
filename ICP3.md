@@ -10,6 +10,8 @@ This icp is running hadoop map reduce program on matrix multiplication.
 4. Create a class 'Reduce.java' and add the code of Reduce.java which is in code ICP3 folder.
 5. Create a class 'MatrixMultiply.java' and add the code of MatrixMultiply.java which is in code ICP3 folder.
 6. Create jar file called MatrixMultiplication.jar of the MatrixPorgram.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/Program.png)
 7. Create a new directory in hdfs using below command:
 
    hadoop fs -mkdir inputMatrix
