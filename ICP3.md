@@ -21,6 +21,16 @@ This icp is running hadoop map reduce program on matrix multiplication.
    hadoop fs -put /home/cloudera/Desktop/M.txt inputMatrix/
    hadoop fs -put /home/cloudera/Desktop/N.txt inputMatrix/
 
+Input M:
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/InputM.png)
+
+Input N:
+https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/InputN.png
+
+
 9. Run MatrixMultiplication.jar file on the two input files using the below command:
 
   hadoop jar /home/cloudera/MatrixMultiplication.jar MatrixMultiply inputMatrix outputMatrix
+
+Output:
+https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/output.png
