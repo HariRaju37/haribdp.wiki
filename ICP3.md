@@ -25,12 +25,9 @@ Input M:
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/InputM.png)
 
 Input N:
-https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/InputN.png
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/InputN.png)
 
 
 9. Run MatrixMultiplication.jar file on the two input files using the below command:
 
   hadoop jar /home/cloudera/MatrixMultiplication.jar MatrixMultiply inputMatrix outputMatrix
-
-Output:
-https://github.com/HariRaju37/haribdp/blob/master/ICP3/Documentation/output.png
