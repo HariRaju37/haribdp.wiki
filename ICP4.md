@@ -81,7 +81,7 @@ create table users(userid int,gender string,id int,ratingsgiven int,zip string) 
 6.Load users.txt file data into users table using below command:
 load data local inpath '/home/cloudera/Downloads/users.txt' into table users;
 
-Screenshot
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP4_Q_3_1.png)
 
 ii. List all movies with genre of movie is “Action” and “Drama”
 
