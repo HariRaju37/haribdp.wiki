@@ -89,7 +89,7 @@ Steps:
 1 . Run the below query to find out the movies belongs to both Action and Drama genre:
 select *from moviesnew where genre like '%Drama%' and genre like '%Action%';
 
-Screenshot
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP4_Q_3_2.png)
 
 iii. List movie ids of all movies with rating equal to 5.
 
