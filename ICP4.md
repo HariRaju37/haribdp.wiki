@@ -15,7 +15,8 @@ create database hivedb;
 3.After creating the database we need to use the same for creating the table by using below command:
 
 use hivedb;
-Screenshot: ICP1_Q1_1
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP4_Q_1.png)
 
 4.Create a table called petrol using the below command:
 create table petrol (distributer_idSTRING,distributer_nameSTRING,amt_INSTRING,amy_OUTSTRING,vol_ININT,vol_OUTINT,yearINT) row format delimited fields terminated by ‘,’ stored as textfile;
