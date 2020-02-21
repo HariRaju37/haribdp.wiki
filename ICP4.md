@@ -98,7 +98,7 @@ Steps:
 1.Run the below query to find out movie ids with ratings equals to 5:
 select m.id,r.rating from moviesnew m join ratings r on (m.id=r.id) where r.rating = 5.0;
 
-screenshot
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP4_Q_3_3.png)
 
 iv. Find top 11 average rated "Action" movies with descending order of rating.
 
