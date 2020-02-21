@@ -27,7 +27,8 @@ load data local inpath‘/home/cloudera/Downloads/petrol.txt’ into table petro
 6.Query the petrol table to check the data has been loaded into table using below command:
 select * from petrol;
 
-Screenshot2
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP4_Q_1_2.png)
 
 7. To find out distributors who have this difference, along with the year and the difference greater than 300 which they have in that year,
 execute below query:
