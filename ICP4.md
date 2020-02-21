@@ -54,7 +54,7 @@ select * from olympicsnew;
 4.Now to find out which country got models for shooting year wise classification, run the below query:
 select * from olympicnew where sport='Shooting' order by country group by year limit 10;
 
-Screenshot
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP_2_2.png)
 
 Question 3:
 
