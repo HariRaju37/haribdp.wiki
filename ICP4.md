@@ -34,7 +34,7 @@ select * from petrol;
 execute below query:
 select distributer_id,year,(vol_IN-vol_OUT) as difference from petrol where (vol_IN-vol_OUT)>300;
 
-scrennshot3
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP4/Documentation/ICP4_Q_1_3.png)
 
 Question 2:
 
