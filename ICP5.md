@@ -49,3 +49,8 @@ sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cl
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/import_sample_table_query.png)
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/import_sample_table_output.png)
+
+10.Now to export data from HDFS(we will use the same data which has been imported to hdfs in the previous step) to RDBMS, create a new table called "student" in enter into mysql using the steps 1 and 2 then run the below command
+
+create table student(id int, name varchar(10));
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/create_table_student.png)
