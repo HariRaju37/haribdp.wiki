@@ -99,3 +99,8 @@ concat columns with ',' separated then so the word count by splitting the file w
 
 analyze table moviesnew compute statistics;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_statistics.png)
+
+3.For identifying pattern run the below query in hive
+
+select title from moviesnew where title like '%1995%'
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/pattern_hive.png)
