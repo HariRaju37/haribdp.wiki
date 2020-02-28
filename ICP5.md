@@ -94,3 +94,8 @@ concat columns with ',' separated then so the word count by splitting the file w
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_word_count_query.png)
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_wordcount_output.png)
+
+2.To get the statistics of a hive table, run the below command in hive
+
+analyze table moviesnew compute statistics;
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_statistics.png)
