@@ -54,3 +54,8 @@ sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cl
 
 create table student(id int, name varchar(10));
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/create_table_student.png)
+
+11.Now export data from hdfs to the mysql table "student" using below command
+
+sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table student --export-dir /user/cloudera/sample/part-m-00000
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_student.png)
