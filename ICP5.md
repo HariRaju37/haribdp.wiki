@@ -93,3 +93,4 @@ steps:
 concat columns with ',' separated then so the word count by splitting the file with ',' separated. see the below command
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_word_count_query.png)
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_wordcount_output.png)
