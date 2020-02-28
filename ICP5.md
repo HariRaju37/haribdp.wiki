@@ -47,3 +47,5 @@ exit;
 
 sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table sample;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/import_sample_table_query.png)
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/import_sample_table_output.png)
