@@ -59,3 +59,4 @@ create table student(id int, name varchar(10));
 
 sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table student --export-dir /user/cloudera/sample/part-m-00000
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_student.png)
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_student_table_output.png)
