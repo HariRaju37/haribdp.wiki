@@ -78,6 +78,10 @@ load data local inpath '/home/cloudera/Downloads/movies.csv' into table moviesne
 create table moviesnew(id int, title varchar(100), genre varchar(100))
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/create_moviesnew_table_mysql.png)
 
+4.Now export movies data from hdfs to rdbms using below command
+
+sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table moviesnew --export-dir /user/hive/warehouse/hivedb.db/moviesnew/movies.csv
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_moviesnew_mysql_output.png)
 
 
 
