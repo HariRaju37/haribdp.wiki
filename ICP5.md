@@ -60,3 +60,24 @@ create table student(id int, name varchar(10));
 sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table student --export-dir /user/cloudera/sample/part-m-00000
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_student.png)
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_student_table_output.png)
+
+Question 2:
+
+steps:
+
+1.Create a table called moviesnew using below command:
+
+create table moviesnew(id int, title string,genre string) > row format delimited > fields terminated by ',' > stored as textfile;
+
+2.Load the movies.csv file data into moviesnew table:
+
+load data local inpath '/home/cloudera/Downloads/movies.csv' into table moviesnew
+
+3.Enter into mysql and create table called "moviesnew" using below command
+
+create table moviesnew(id int, title varchar(100), genre varchar(100))
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/create_moviesnew_table_mysql.png)
+
+
+
+
