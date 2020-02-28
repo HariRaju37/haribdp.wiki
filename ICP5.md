@@ -83,5 +83,13 @@ create table moviesnew(id int, title varchar(100), genre varchar(100))
 sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table moviesnew --export-dir /user/hive/warehouse/hivedb.db/moviesnew/movies.csv
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/export_moviesnew_mysql_output.png)
 
+Question 3:
 
+word count on moviesnew table in hive
 
+steps:
+
+1.To run word count on moviesnew table in hive,
+concat columns with ',' separated then so the word count by splitting the file with ',' separated. see the below command
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/hive_word_count_query.png)
