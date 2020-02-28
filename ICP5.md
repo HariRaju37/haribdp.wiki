@@ -38,3 +38,12 @@ insert into sample values(2, 'Sai Prasad');
 
 select * from sample;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/create_table_sample_mysql.png)
+
+8.exit from mysql using below command
+
+exit;
+
+9.Now to import sample table data to HDFS, use the below command
+
+sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table sample;
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_5/import_sample_table_query.png)
