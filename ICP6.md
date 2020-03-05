@@ -57,5 +57,10 @@ ii. In q field
 genre_s:fantasy
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query2.png)
 
+iii. In q field put :
+In rows field put 0
+Tick on facet
+In facet_field put author
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query2.png)
 
 
