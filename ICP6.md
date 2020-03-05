@@ -29,4 +29,7 @@ name:"45" AND directed_by:"Gary Lennon"
 iii. name:Love*
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query3.png)
 
+iv.name:"Dirty"~9
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query4.png)
+
 
