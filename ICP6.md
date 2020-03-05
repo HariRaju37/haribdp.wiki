@@ -23,5 +23,8 @@ Execute below queries in the field q
 i.name:Accepted
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query1.png)
 
+name:"45" AND directed_by:"Gary Lennon"
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query2.png)
+
 
 
