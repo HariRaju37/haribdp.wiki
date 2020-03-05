@@ -38,4 +38,19 @@ v. (name:Dirty OR name:Deed)^1.5 (genre:Black OR genre:Drama)
 vi. name:"Dirty Deeds"
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query6.png)
 
+Question 2:
+
+Genarate an instance directory using below command:
+solrctl instancedir--generate /books/book_dir
+
+Create instance directory in /tmp/films
+solrctl instancedir--create books /books/book_dir
+
+Create collection called "films"
+solrctl collection --create books_collection
+
+Execute below queries
+i. To restrict number of records put the 2 value in rows field In row field 2
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query1.png)
+
 
