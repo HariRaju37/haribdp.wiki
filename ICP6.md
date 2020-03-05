@@ -50,7 +50,12 @@ Create collection called "films"
 solrctl collection --create books_collection
 
 Execute below queries
-i. To restrict number of records put the 2 value in rows field In row field 2
+i. To restrict number of records put the 2 value in rows field In row field 5
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query1.png)
+
+ii. In q field
+genre_s:fantasy
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query2.png)
+
 
 
