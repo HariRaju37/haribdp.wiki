@@ -64,5 +64,8 @@ In facet_field put author
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query3.png)
 
 iv. In q field put author:"George R.R. Martin" AND inStock:"true"
-![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query3.png)
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query4.png)
+
+v. In q field put price:[6.99 TO 7.99]
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query5.png)
 
