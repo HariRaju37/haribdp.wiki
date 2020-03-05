@@ -1,9 +1,8 @@
-ntroduction:
+ICP6:
 
-This ICP is about explore Solr and querying in solr UI.
+ICP6 is about learning Solr and querying in solr UI.
 
-Solution steps:
-
+steps:
 Question 1:
 
 Genarate an instance directory using below command:
@@ -14,3 +13,6 @@ solrctl instancedir--create films /tmp/films
 
 Create collection called "films"
 solrctl collection --create films
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Create_Movies_Collection.png)
+
+
