@@ -15,4 +15,9 @@ Create collection called "films"
 solrctl collection --create films
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Create_Movies_Collection.png)
 
+Now open solr and see for the newly created collection.
+Now click on document and copy movies dataset data and click on submit document.
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Document_Upload.png)
+
+
 
