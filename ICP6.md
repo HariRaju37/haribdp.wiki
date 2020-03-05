@@ -32,4 +32,7 @@ iii. name:Love*
 iv.name:"Dirty"~9
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query4.png)
 
+v. (name:Dirty OR name:Deed)^1.5 (genre:Black OR genre:Drama)
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query4.png)
+
 
