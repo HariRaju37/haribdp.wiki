@@ -61,6 +61,8 @@ iii. In q field put :
 In rows field put 0
 Tick on facet
 In facet_field put author
-![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query2.png)
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query3.png)
 
+iv. In q field put author:"George R.R. Martin" AND inStock:"true"
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Books_Query3.png)
 
