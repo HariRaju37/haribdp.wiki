@@ -26,5 +26,7 @@ i.name:Accepted
 name:"45" AND directed_by:"Gary Lennon"
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query2.png)
 
+iii. name:Love*
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query3.png)
 
 
