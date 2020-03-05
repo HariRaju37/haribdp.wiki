@@ -19,5 +19,9 @@ Now open solr and see for the newly created collection.
 Now click on document and copy movies dataset data and click on submit document.
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Document_Upload.png)
 
+Execute below queries in the field q
+i.name:Accepted
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_6/Documentation/Movies_Query1.png)
+
 
 
