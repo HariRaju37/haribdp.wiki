@@ -1,7 +1,7 @@
 ## INTRODUCTION
 
-ICP7 is all about learning cassandra.
-It is an open source Data Management system that has the ability to handle very vast data and the data can be distributed over the servers.
+**ICP7 is all about learning cassandra.**
+**It is an open source Data Management system that has the ability to handle very vast data and the data can be distributed over the servers.**
 
 Steps:
 
