@@ -46,3 +46,8 @@ select name,jobtitle,salary from emp1 where hiredate='1999-06-11';
 Query:
 select lastname,salary from emp1;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%204.png)
+
+**Question 5: Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**
+Query:
+select lastname,salary,managerid from emp1 where salary=45000 allow filtering;
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%205.png)
