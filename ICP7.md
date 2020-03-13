@@ -8,7 +8,7 @@ Steps:
 1. In cassandra, first create a key space with the name "test" using below command:
    CREATE KEYSPACE test WITH REPLICATION={'class':'SimpleStrategy','replication_factor':3}
 
-2. Then execute the below command to enter into the test key space using below command:
+2. Then execute the below command to enter into the test key space using below command
    use test;
 
 3. Now create a table called "emp1" using below command:
@@ -25,7 +25,12 @@ Steps:
 6. Verify if the data from csv has been loaded to the table properly by checking the records.
    select * from emp1;
 
-Question 1:
+# Question 1: List the empID,ename,jobtitle,and hiredate of employee from the employee table.
 Execute the below query:
 select * from emp1;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%201.png)
+
+# Question 2: List the name,salary of the employees who are clerks.
+Execute the below query:
+select lastname,salary from emp1 where jobtitle='manager' allow filtering;
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%202.png)
