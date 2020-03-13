@@ -26,11 +26,18 @@ Steps:
    select * from emp1;
 
 **Question 1: List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
-Execute the below query:
+Query:
 select * from emp1;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%201.png)
 
+
 **Question 2: List the name,salary of the employees who are clerks.**
-Execute the below query:
+Query:
 select lastname,salary from emp1 where jobtitle='manager' allow filtering;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%202.png)
+
+
+**Question 3:List the name,job,salary of every employee joined on ‘february18,2000’,**
+Query:
+select name,jobtitle,salary from emp1 where hiredate='1999-06-11';
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%203.png)
