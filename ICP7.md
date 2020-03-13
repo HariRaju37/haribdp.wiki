@@ -41,3 +41,8 @@ select lastname,salary from emp1 where jobtitle='manager' allow filtering;
 Query:
 select name,jobtitle,salary from emp1 where hiredate='1999-06-11';
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%203.png)
+
+**Question 4: List name and annual salary of all the employees.**
+Query:
+select lastname,salary from emp1;
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%204.png)
