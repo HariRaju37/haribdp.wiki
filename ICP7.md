@@ -25,12 +25,12 @@ Steps:
 6. Verify if the data from csv has been loaded to the table properly by checking the records.
    select * from emp1;
 
-# Question 1: List the empID,ename,jobtitle,and hiredate of employee from the employee table.
+**Question 1: List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
 Execute the below query:
 select * from emp1;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%201.png)
 
-# Question 2: List the name,salary of the employees who are clerks.
+**Question 2: List the name,salary of the employees who are clerks.**
 Execute the below query:
 select lastname,salary from emp1 where jobtitle='manager' allow filtering;
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_7/Documentation/query%202.png)
