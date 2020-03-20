@@ -18,3 +18,5 @@ Following are the outputs of the word count program:
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_8/Documentation/WordCount%20output.png)
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_8/Documentation/Word%20count%20action%201%20output.png)
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_8/Documentation/Word%20count%20action%202%20output.png)
