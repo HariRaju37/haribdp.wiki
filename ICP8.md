@@ -34,3 +34,7 @@ Now using groupByKey and map values with the temperature and convert it into arr
 Used hash HashPartitioner and made 2 partitions.
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_8/Documentation/Secondary%20sort%20code.png)
+
+Output
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_8/Documentation/Secondary%20sort%20output.png)
