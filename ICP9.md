@@ -10,3 +10,23 @@ Merge Sort is a Divide and Conquer algorithm
 It divides input array into two halves, calls itself for the two halves and then merges the two sorted halves
 The merge () function is used for merging two halves
 The merge (arr, l, m, r) is key process that assumes that arr[l..m] and arr[m+1..r] are sorted and merges the two sorted sub-arrays into one
+
+Merge sort:
+
+Code explanation:
+
+Wrote a method called merge Sort with a list input parameter(List(7,1,90,3,5,8)).
+
+The merge Sort method takes the middle index number by dividing the input list length with 2.
+
+If the middle number is zero then it returns the same input list.
+
+If the middle number is not zero, it splits the the input list exactly at the middle number.
+
+After split, the input list will become two lists namely left,right and the merge Sort method will be again called with the two split lists and this this process goes on till the elements in array becomes one(recursive function).
+
+After that, a method with the name "merge" will be called where it checks for the each number with the greater or lesser with other number and then merge into a single list.
+
+Output:
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_9/Documentation/Merge%20sort.png)
