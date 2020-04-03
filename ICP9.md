@@ -32,3 +32,27 @@ After that, a method with the name "merge" will be called where it checks for th
 # Depth First Sorting:
 
 The depth-first algorithm sticks with one path, following that path down a graph structure until it ends. The breadth-first search approach, however, evaluates all the possible paths from a given node equally, checking all potential vertices from one node together, and comparing them simultaneously.
+
+**Code explanation:**
+
+Input taken
+
+1 -> List(7,9), 7 -> List(1,8),8 -> List(7,9), 9 -> List(1,8)
+
+The above input as a graph is
+
+1-----7 | | 9-----8
+
+Here, 1 has a path with 7 and 9, 7 has a path with 1 and 8, 8 has path with 7 and 9 also 9 has path with 1 and 8.
+
+**Code explanation:**
+
+Passed input graph and a start vertex 1 to a method named DFS.
+In the DFS method, one more method will get called DFS0 with the start vertex 1 and the List visited(on the first call visited value will be null).
+In this method,it will check for the vertex visited and if it is visited it will get the next neighbor vertex which is not visited.
+The same DFS0 will be called(recursive function) for all the vertex and get the final list with all the values.
+Finally the method output will be reversed which is the required output.
+
+Output:
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_9/Documentation/Depth%20First.png)
