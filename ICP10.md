@@ -2,9 +2,9 @@
 
 **Import the dataset and create data frames directly on import.**
 
-Part 1:
+### **Part 1:**
 
-1.Import the dataset and create data framesdirectly on import.
+**1.Import the dataset and create data framesdirectly on import.**
 
 Import csv from pyspark.sql import SparkSession import pyspark.sql.functions as f
 
@@ -20,7 +20,7 @@ df.write.option("header", "true").csv("spark_survey3.csv")
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%202.png)
 
-3.Check for Duplicate records in the dataset.
+**3.Check for Duplicate records in the dataset.**
 print(df.dropDuplicates().count())
 
 df.groupBy(df.columns)
@@ -30,5 +30,11 @@ df.groupBy(df.columns)
 .show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%203.png)
+
+**4.Apply Union operation on the dataset and order the output by CountryName alphabetically.**
+
+spark.sql("select * from Survey where Gender = 'Male' or Gender = 'M' or Gender='male'").createTempView("Table_Male") spark.sql("select * from Survey where Gender = 'Female' or Gender = 'female'").createTempView("Table_Female") spark.sql("select * from Table_Male union select * from Table_Female order by Country").show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%204.png)
 
 
