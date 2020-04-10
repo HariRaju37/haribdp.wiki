@@ -58,4 +58,10 @@ spark.sql("select m.age,m.Country,m.Gender, m.treatment,f.Gender,f.treatment fro
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Part%202%20-%20Question%201-%20Agg.png)
 
+**2. Write a query to fetch 13th Row in the dataset.**
+
+spark.sql("select * from Survey ORDER BY Timestamp limit 13").createTempView("Test") spark.sql("select * from Test order by Timestamp desc limit 1").show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Part%202%20-%20Question%202.png)
+
 
