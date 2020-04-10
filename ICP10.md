@@ -4,7 +4,7 @@
 
 ### **Part 1:**
 
-**1.Import the dataset and create data framesdirectly on import.**
+**1. Import the dataset and create data framesdirectly on import.**
 
 Import csv from pyspark.sql import SparkSession import pyspark.sql.functions as f
 
@@ -15,7 +15,7 @@ spark = SparkSession
 
 df = spark.read.csv(r"C:\Users\Hari\Downloads\survey.csv",header=True)
 
-Save data to file.
+**2.Save data to file.**
 df.write.option("header", "true").csv("spark_survey3.csv")
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%202.png)
@@ -36,5 +36,10 @@ df.groupBy(df.columns)
 spark.sql("select * from Survey where Gender = 'Male' or Gender = 'M' or Gender='male'").createTempView("Table_Male") spark.sql("select * from Survey where Gender = 'Female' or Gender = 'female'").createTempView("Table_Female") spark.sql("select * from Table_Male union select * from Table_Female order by Country").show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%204.png)
+
+**5. Use Groupby Query based ontreatment.**
+spark.sql("select treatment,count(*) as count from Survey group by treatment").show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%205.png)
 
 
