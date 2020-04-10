@@ -16,6 +16,7 @@ spark = SparkSession
 df = spark.read.csv(r"C:\Users\Hari\Downloads\survey.csv",header=True)
 
 **2.Save data to file.**
+
 df.write.option("header", "true").csv("spark_survey3.csv")
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%202.png)
@@ -38,8 +39,19 @@ spark.sql("select * from Survey where Gender = 'Male' or Gender = 'M' or Gender=
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%204.png)
 
 **5. Use Groupby Query based ontreatment.**
+
 spark.sql("select treatment,count(*) as count from Survey group by treatment").show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%205.png)
+
+**### Part 2:**
+
+Apply the basic queries related to Joins and aggregate functions(at least 2)
+
+spark.sql("select m.age,m.Country,m.Gender, m.treatment,f.Gender,f.treatment from Table_Male m join Table_Female f on m.Country = f.Country").show()
+
+spark.sql("select m.age,m.Country,m.Gender, m.treatment,f.Gender,f.treatment from Table_Male m left join Table_Female f on m.State = f.State").show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Part%202%20-%20Question%201-%20Join%201.png)
 
 
