@@ -13,9 +13,22 @@ spark = SparkSession
 .appName("Python Spark SQL basic example")
 .getOrCreate()
 
-df = spark.read.csv(r"C:\Users\jagad\Downloads\survey.csv",header=True)
+df = spark.read.csv(r"C:\Users\Hari\Downloads\survey.csv",header=True)
 
 Save data to file.
 df.write.option("header", "true").csv("spark_survey3.csv")
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%202.png)
+
+3.Check for Duplicate records in the dataset.
+print(df.dropDuplicates().count())
+
+df.groupBy(df.columns)
+.count()
+.where(f.col('count') > 1)
+.select(f.sum('count'))
+.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Question%203.png)
+
+
