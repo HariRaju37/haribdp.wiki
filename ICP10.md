@@ -56,4 +56,6 @@ spark.sql("select m.age,m.Country,m.Gender, m.treatment,f.Gender,f.treatment fro
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Part%202%20-%20Question%201-%20Join%202.png)
 
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_10/Documentation/Part%202%20-%20Question%201-%20Agg.png)
+
 
