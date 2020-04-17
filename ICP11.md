@@ -18,11 +18,11 @@ Spark Streaming provides a high-level abstraction called discretized stream or D
 
 It represents a continuous stream of data.
 
-Question 1:
+**Question 1:**
 
 Spark Streaming using log file generator.
 
-steps:
+**steps:**
 
 1.Taken a text file called lorem.txt to generate log files.
 
@@ -53,3 +53,7 @@ Write a spark word count program of Spark Streaming received from a data server 
 3.Now in the port wrote a text "Hi How are you are where are you"
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/2-1.png)
+
+4.Now wrote a program in the file socketProgram which takes the text 8089 protocal and count the frequency of each word as explained in the question1 3rd step.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/2-2.png)
