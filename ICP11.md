@@ -57,3 +57,18 @@ Write a spark word count program of Spark Streaming received from a data server 
 4.Now wrote a program in the file socketProgram which takes the text 8089 protocal and count the frequency of each word as explained in the question1 3rd step.
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/2-2.png)
+
+Bonus question:
+Spark Streaming for Character Frequency
+
+steps:
+
+1.Entered into nc in the port number 8086 with the command nc -l -p 8089
+
+2.Now in the port wrote a text "Hi this is letter frequency program"
+
+2.Simultaneously ran the file LetterFrequency.py which takes the input from nc server and split the each line with delimiter space then map with each word which got by splitting with space with the key length of the word.
+After mapping, reduced with the key which is nothing but length of the word and grouped the corresponding values with , separated.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/Bonus.png)
+
