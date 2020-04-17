@@ -58,10 +58,11 @@ Write a spark word count program of Spark Streaming received from a data server 
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/2-2.png)
 
-Bonus question:
+### Bonus question:
+
 Spark Streaming for Character Frequency
 
-steps:
+**steps:**
 
 1.Entered into nc in the port number 8086 with the command nc -l -p 8089
 
