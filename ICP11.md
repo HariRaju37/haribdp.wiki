@@ -1,6 +1,7 @@
-# Introduction:
+# Objective
 
-**This ICP is about Apache Spark Streaming**
+To do spark streaming using Log File Generator
+To do spark streaming for TCP Socket
 
 Question 1:
 
