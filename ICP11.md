@@ -39,3 +39,17 @@ After mappring, redcuceByKey takes the all keys in the above example(Hi,Hello,Hi
 Hence the output will be (Hi,2),(Hello,1)
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/1-2.png)
+
+**Question 2:**
+
+Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
+
+**steps:**
+
+1.This question is like the first question but the input will be taken from nc socket.
+
+2.Entered into nc in the port number 8086 with the command nc -l -p 8089
+
+3.Now in the port wrote a text "Hi How are you are where are you"
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/2-1.png)
