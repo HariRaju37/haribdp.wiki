@@ -72,3 +72,5 @@ After mapping, reduced with the key which is nothing but length of the word and 
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/Bonus.png)
 
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_11/Documentation/Bonus1.png)
+
