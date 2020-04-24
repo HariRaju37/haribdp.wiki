@@ -45,3 +45,13 @@ Used drop duplicants method to remove duplicates also used distinct.
 station_data_df_dropduplicates = station_data_df.dropDuplicates() station_data_df_dropduplicates.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%203.png)
+
+**Question 4**:Name Columns and **Question 5**:Output DataFrame
+
+**Steps**: Renamed the statio_id column to id and then created dataframe based out of it. Also used distinct to remove duplicates.
+
+station_data_df_renamecolumns=station_data_df.withColumnRenamed("station_id","id").select("id").distinct() 
+
+station_data_df_renamecolumns.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%204%20%26%205.png)
