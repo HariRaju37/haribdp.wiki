@@ -83,3 +83,9 @@ g.vertices.show(20)
 **Steps**: Code to show edges is g.edges.show(20)
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%208.png)
+
+**Question 9**: Vertex in-Degree
+
+**Steps**: Code to show vertex indegrees: g.inDegrees.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%209.png)
