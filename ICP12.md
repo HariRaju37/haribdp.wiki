@@ -35,3 +35,13 @@ Concatenated lat and lang columns of station data using lit function which is ba
 concat = station_data_df.select(f.concat("lat",f.lit("=>"),"long")) concat.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%202.png)
+
+**Question 3**: Remove duplicates
+
+**Steps:**
+
+Used drop duplicants method to remove duplicates also used distinct.
+
+station_data_df_dropduplicates = station_data_df.dropDuplicates() station_data_df_dropduplicates.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%203.png)
