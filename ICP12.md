@@ -23,3 +23,15 @@ trips_df= sqlcontext.read.format("csv").option("header", "true").csv(r'C:\Users\
 station_data_df.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%201.png)
+
+**Question 2:**
+
+Concatenate chunks into list & convert to DataFrame
+
+**Steps:**
+
+Concatenated lat and lang columns of station data using lit function which is basically for interacting with the columns.
+
+concat = station_data_df.select(f.concat("lat",f.lit("=>"),"long")) concat.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%202.png)
