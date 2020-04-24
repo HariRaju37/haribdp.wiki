@@ -77,3 +77,9 @@ Then shown vertices with the below code
 g.vertices.show(20)
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%207.png)
+
+**Question 8**: Show some edges
+
+**Steps**: Code to show edges is g.edges.show(20)
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%208.png)
