@@ -55,3 +55,11 @@ station_data_df_renamecolumns=station_data_df.withColumnRenamed("station_id","id
 station_data_df_renamecolumns.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%204%20%26%205.png)
+
+**Question 6**: Create vertices
+
+**Steps**: Created vertices from the dataframe station_df as below.
+
+station_vertices = station_data_df.withColumnRenamed("name","id").select("id").distinct() station_vertices.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%206.png)
