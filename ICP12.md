@@ -63,3 +63,17 @@ station_data_df_renamecolumns.show()
 station_vertices = station_data_df.withColumnRenamed("name","id").select("id").distinct() station_vertices.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%206.png)
+
+**Question 7**: Show some vertices
+
+**Steps:**
+
+First created graph as shown in below code
+
+g=GraphFrame(station_vertices,trip_edges)
+
+Then shown vertices with the below code
+
+g.vertices.show(20)
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%207.png)
