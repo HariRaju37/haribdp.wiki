@@ -89,3 +89,9 @@ g.vertices.show(20)
 **Steps**: Code to show vertex indegrees: g.inDegrees.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%209.png)
+
+**Question 10**: Vertex out-Degree
+
+**Steps**: Code to show vertex indegrees: g.outDegrees.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%2010.png)
