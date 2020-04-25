@@ -1,6 +1,6 @@
 ## Introduction:
 
-This ICP I am doing the assignment using Graph Frames and GraphX
+This ICP is about Graph Frames and GraphX
 
 Graph Frames represent graphs: vertices and edges
 
