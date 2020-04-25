@@ -95,3 +95,9 @@ g.vertices.show(20)
 **Steps**: Code to show vertex indegrees: g.outDegrees.show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%2010.png)
+
+**Question 11**: Apply the motif findings.
+
+**Steps**: Code for motif: g.find("(a)-[b]->(e)").show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%2011.png)
