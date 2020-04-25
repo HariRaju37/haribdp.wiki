@@ -101,3 +101,11 @@ g.vertices.show(20)
 **Steps**: Code for motif: g.find("(a)-[b]->(e)").show()
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Question%2011.png)
+
+**Bonus:**
+
+**Question **1: Vertex degree
+
+**Steps**: Code for vertex degree: g.degrees.show()
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_12/Documentation/Bonus%20-1.png)
