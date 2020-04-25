@@ -16,9 +16,9 @@ Import the dataset as a csv file and create data framesdirectly on importthan cr
 
 Created the dataframe by importing the given datasets station_data and trips data using below code
 
-station_data_df= sqlcontext.read.format("csv").option("header","true").csv(r'C:\Users\jagad\Downloads\201508_station_data.csv') 
+station_data_df= sqlcontext.read.format("csv").option("header","true").csv(r'C:\Users\Hari\Downloads\201508_station_data.csv') 
 
-trips_df= sqlcontext.read.format("csv").option("header", "true").csv(r'C:\Users\jagad\Downloads\201508_trip_data.csv') 
+trips_df= sqlcontext.read.format("csv").option("header", "true").csv(r'C:\Users\Hari\Downloads\201508_trip_data.csv') 
 
 station_data_df.show()
 
