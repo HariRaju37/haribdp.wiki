@@ -41,3 +41,13 @@ Shortest path creation on the graph.
 Page rank algorithm
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Page%20Rank%20Algorithm.PNG)
+
+### Question 5:
+
+**Save graphs generated to a file.**
+
+Save graphs into file.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Saved%20Vertex.PNG)
+
+
