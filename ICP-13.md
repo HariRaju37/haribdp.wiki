@@ -52,4 +52,14 @@ Save graphs into file.
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Saved%20Edge.PNG)
 
+# Bonus
+
+### Question 1:
+
+**Apply Label Propagation Algorithm**
+
+Label Propagation Algorithm
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Label%20Propogation.PNG)
+
 
