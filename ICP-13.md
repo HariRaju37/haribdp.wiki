@@ -18,3 +18,10 @@ Then created vertices and edges from the imported data frames to create the grap
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Edges.PNG)
 
+### Question 2:
+
+**Triangle Count**
+
+Triangle count on the created graph.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Traingle%20Count.PNG)
