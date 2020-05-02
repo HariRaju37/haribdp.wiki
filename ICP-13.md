@@ -33,3 +33,11 @@ Triangle count on the created graph.
 Shortest path creation on the graph.
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Shrotest%20Path.PNG)
+
+### Question 4:
+
+**Apply Page Rank algorithm on the dataset.**
+
+Page rank algorithm
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Page%20Rank%20Algorithm.PNG)
