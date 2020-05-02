@@ -62,4 +62,12 @@ Label Propagation Algorithm
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Label%20Propogation.PNG)
 
+### Question 2:
+
+**Apply BFS algorithm**
+
+BFS algorithm
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/BFS.PNG)
+
 
