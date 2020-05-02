@@ -12,3 +12,7 @@ Imported the given data set into csv file and created data frame.
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/DF%20Creation.PNG)
 
+Then created vertices and edges from the imported data frames to create the graph.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Vertices.PNG)
+
