@@ -1,0 +1,14 @@
+## Introduction:
+
+**This ICP is about Graph Frames and GraphXAlgorithms in spark.**
+
+**Question 1:**
+
+Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.
+
+**steps**:
+
+Imported the given data set into csv file and created data frame.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/DF%20Creation.PNG)
+
