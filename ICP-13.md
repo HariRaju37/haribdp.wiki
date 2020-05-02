@@ -25,3 +25,11 @@ Then created vertices and edges from the imported data frames to create the grap
 Triangle count on the created graph.
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Traingle%20Count.PNG)
+
+### Question 3:
+
+**Find Shortest Paths w.r.t. Landmarks**
+
+Shortest path creation on the graph.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_13/Documentation/Shrotest%20Path.PNG)
