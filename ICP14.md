@@ -1,0 +1,15 @@
+## Introduction:
+
+**This ICP is about Apache spark Mlib**
+
+Question 1:
+
+### Classification
+
+### Naive Bayes:
+
+Steps:
+
+Create data frame with the the given data set
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/DF_creation.PNG)
