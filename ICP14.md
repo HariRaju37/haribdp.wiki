@@ -23,3 +23,10 @@ Create data frame with the the given data set
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Navy%20Bites.PNG)
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Navy%20Bites1.PNG)
+
+**## Decision Tree**
+
+Applied Decision tree algorithm on the created train and test data from the input data frame and got the accuracy
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/DecisionTree.PNG)
+
