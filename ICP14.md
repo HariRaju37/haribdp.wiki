@@ -21,3 +21,5 @@ Create data frame with the the given data set
 3. Get the accuracy using Naive Bayes algorithm
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Navy%20Bites.PNG)
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Navy%20Bites1.PNG)
