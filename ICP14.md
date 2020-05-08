@@ -61,3 +61,9 @@ Created dataframe using the given data set and applied Linear Regression algorit
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/LinearRegression.PNG)
 
+### Logistic Regression:
+
+1.Applied logistic regression algorithm on the same dataframe which has been created for linear regression.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/LogisticData.PNG)
+
