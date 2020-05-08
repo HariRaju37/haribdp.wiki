@@ -13,3 +13,7 @@ Steps:
 Create data frame with the the given data set
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/DF_creation.PNG)
+
+2.Changed the required columns into integer data type
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/rename_columns.PNG)
