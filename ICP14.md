@@ -51,5 +51,13 @@ Steps:
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Kmeans.PNG)
 
 
+Quesion 3:
 
+Regression:
+
+Linear Regression:
+
+Created dataframe using the given data set and applied Linear Regression algorithm.
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/LinearRegression.PNG)
 
