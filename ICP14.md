@@ -38,3 +38,18 @@ Applied Random forest algorithm with change in the value of input number Trees
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Random%20Forest1.PNG)
 
+## Question 2:
+
+Clustering:
+
+Kmeans algorithm:
+
+Steps:
+
+1. Created spark data frame using the data set diabetes and applied Kmeans algorithm
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Kmeans.PNG)
+
+
+
+
