@@ -17,3 +17,7 @@ Create data frame with the the given data set
 2.Changed the required columns into integer data type
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/rename_columns.PNG)
+
+3. Get the accuracy using Naive Bayes algorithm
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Navy%20Bites.PNG)
