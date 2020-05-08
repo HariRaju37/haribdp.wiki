@@ -30,3 +30,11 @@ Applied Decision tree algorithm on the created train and test data from the inpu
 
 ![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/DecisionTree.PNG)
 
+**### Random Forest**
+
+Applied Random forest algorithm with change in the value of input number Trees
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Random%20Forest.PNG)
+
+![](https://github.com/HariRaju37/haribdp/blob/master/ICP_14/Documentation/Random%20Forest1.PNG)
+
